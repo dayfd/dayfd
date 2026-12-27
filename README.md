@@ -1,4 +1,4 @@
-# Hi, I am <img src="logo.png" alt="A cat asleep on a keyboard" width="50"> and I do stuff
+# Hi, I am <img src="logo.png" alt="DayFD logo" width="50"> and I do stuff
 
 What do I do, you may ask?  
 Don't... because I don't have anything to show for it,  
@@ -13,5 +13,5 @@ I experiment with AI and am well versed on the topic and I am very privacy heavy
 
 Have a lovely day or night.
 
-Thanks for stopping by,
-
+Thanks for stopping by
+<img src="anim-logo.gif" alt="Animated DayFD Logo" width="50">
