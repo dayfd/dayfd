@@ -13,5 +13,6 @@ I experiment with AI and am well versed on the topic and I am very privacy heavy
 
 Have a lovely day or night.
 
-Thanks for stopping by
-<img src="anim-logo.gif" alt="Animated DayFD Logo" width="50">
+Thanks for stopping by  
+  
+<img src="anim-logo.gif" alt="Animated DayFD Logo" width="120">
