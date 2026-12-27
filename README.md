@@ -7,8 +7,9 @@ I keep my repos private because I do stuff that doesn't really need the public's
 Anyways, I do have a website for the odd-occasion where I do do stuff for people to see ([dayfd.dev](https://dayfd.dev))  
 Since my actual website is closed-source, I do have a repo for my "[webapps](https://dayfd.dev/wa/)" if I want them to be open-source
 
+I don't use GitHub or Git often (tbh I don't fully even understand it) but nonetheless I am here,  
 I also make very basic designs, animations, and stuff, If you wanna talk to me I have my socials on my website, also in my Github profile.  
-I experiment with AI and is well versed on the topic and I am very privacy heavy, "Big Corpo" can be shoved up where the sun don't shine.
+I experiment with AI and am well versed on the topic and I am very privacy heavy, "Big Corpo" can pry my data out of my cold dead hands. (I understand I am using a Microsoft product but you really think I gave them my real name, age, number, email, or ID, I think not)
 
 Have a lovely day or night.
 
